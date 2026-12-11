@@ -1,1 +1,1 @@
-manual retry: 2026-12-06 planned/error posts require due-post recovery and confirmation on Instagram/X; retry only unresolved entries once; verify and replenish 2026-12-07 through 2026-12-09 horizon; requested at 2026-12-06T10:34:27+09:00
+manual retry: 2026-12-11 planned/error posts require due-post recovery and confirmation on Instagram/X; retry only unresolved entries once; verify and replenish 2026-12-12 through 2026-12-14 horizon; requested at 2026-12-11T10:30:19+09:00
